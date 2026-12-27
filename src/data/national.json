@@ -1,0 +1,522 @@
+{
+  "facilities": {
+    "sc": {
+      "key": "sc",
+      "label": "Sub Centres",
+      "unitCount": 34,
+      "total05": 146026,
+      "total24": 167230,
+      "total25": 168364,
+      "changePct": 15.297275827592346
+    },
+    "phc": {
+      "key": "phc",
+      "label": "Primary Health Centres",
+      "unitCount": 34,
+      "total05": 23236,
+      "total24": 25785,
+      "total25": 25886,
+      "changePct": 11.404716818729558
+    },
+    "chc": {
+      "key": "chc",
+      "label": "Community Health Centres",
+      "unitCount": 34,
+      "total05": 3346,
+      "total24": 5639,
+      "total25": 5663,
+      "changePct": 69.24686192468619
+    }
+  },
+  "buildings": {
+    "sc": {
+      "key": "sc",
+      "label": "Sub Centres",
+      "likeForLike": {
+        "unitCount": 27,
+        "excludedIds": [
+          "INAR",
+          "INBR",
+          "INCH",
+          "INDL",
+          "INJH",
+          "INJK",
+          "INNL"
+        ],
+        "total05": 128521,
+        "govt05": 63893,
+        "total25": 150034,
+        "govt25": 111342,
+        "pct05": 49.714054512492126,
+        "pct25": 74.21117879947212,
+        "changePp": 24.497124286979997
+      },
+      "allIndia2005": {
+        "total": 146026,
+        "govt": 63901,
+        "rented": 50338,
+        "free": 14295
+      },
+      "allIndia2025": {
+        "total": 168364,
+        "govt": 121162,
+        "rented": 23363,
+        "free": 23839,
+        "govtPct": 71.96431541184576
+      }
+    },
+    "phc": {
+      "key": "phc",
+      "label": "Primary Health Centres",
+      "likeForLike": {
+        "unitCount": 27,
+        "excludedIds": [
+          "INAR",
+          "INBR",
+          "INCH",
+          "INDL",
+          "INJH",
+          "INJK",
+          "INMN"
+        ],
+        "total05": 20528,
+        "govt05": 16015,
+        "total25": 22733,
+        "govt25": 21696,
+        "pct05": 78.01539360872954,
+        "pct25": 95.43834953591694,
+        "changePp": 17.422955927187402
+      },
+      "allIndia2005": {
+        "total": 23236,
+        "govt": 16023,
+        "rented": 2826,
+        "free": 1687
+      },
+      "allIndia2025": {
+        "total": 25886,
+        "govt": 24169,
+        "rented": 523,
+        "free": 1194,
+        "govtPct": 93.36707100363131
+      }
+    },
+    "chc": {
+      "key": "chc",
+      "label": "Community Health Centres",
+      "likeForLike": {
+        "unitCount": 26,
+        "excludedIds": [
+          "INAR",
+          "INBR",
+          "INCH",
+          "INDH",
+          "INDL",
+          "INJH",
+          "INJK",
+          "INMN"
+        ],
+        "total05": 3078,
+        "govt05": 2819,
+        "total25": 5044,
+        "govt25": 4965,
+        "pct05": 91.58544509421702,
+        "pct25": 98.43378271213322,
+        "changePp": 6.848337617916201
+      },
+      "allIndia2005": {
+        "total": 3346,
+        "govt": 2822,
+        "rented": 5,
+        "free": 254
+      },
+      "allIndia2025": {
+        "total": 5663,
+        "govt": 5572,
+        "rented": 12,
+        "free": 79,
+        "govtPct": 98.39307787391843
+      }
+    }
+  },
+  "staff": {
+    "doctors": {
+      "key": "doctors",
+      "label": "Doctors at PHCs",
+      "shortLabel": "PHC Doctors",
+      "hasReq": true,
+      "likeForLike": {
+        "unitCount": 28,
+        "excludedIds": [
+          "INAS",
+          "INBR",
+          "INCH",
+          "INDL",
+          "INJH",
+          "INUP"
+        ],
+        "san05": 24445,
+        "pos05": 20285,
+        "san25": 31082,
+        "pos25": 24554,
+        "fill05": 82.9822049498875,
+        "fill25": 78.99749050897626,
+        "fillChangePp": -3.9847144409112474,
+        "posChangePct": 21.045107222085285
+      },
+      "allIndia2005": {
+        "req": 23236,
+        "san": 24476,
+        "pos": 20308,
+        "vacIgnoringSurplus": 4282,
+        "shortIgnoringSurplus": 1004
+      },
+      "allIndia2025": {
+        "req": 25886,
+        "san": 38495,
+        "pos": 29092,
+        "vacIgnoringSurplus": 9408,
+        "vacNet": 9403,
+        "shortIgnoringSurplus": 3378,
+        "fillRate": 75.57345109754515
+      }
+    },
+    "specialists": {
+      "key": "specialists",
+      "label": "Specialists at CHCs",
+      "shortLabel": "CHC Specialists",
+      "hasReq": false,
+      "likeForLike": {
+        "unitCount": 25,
+        "excludedIds": [
+          "INAS",
+          "INBR",
+          "INCH",
+          "INDH",
+          "INDL",
+          "INHP",
+          "INJH",
+          "INOR",
+          "INUP"
+        ],
+        "san05": 7080,
+        "pos05": 3544,
+        "san25": 7508,
+        "pos25": 3314,
+        "fill05": 50.056497175141246,
+        "fill25": 44.139584443260524,
+        "fillChangePp": -5.916912731880721,
+        "posChangePct": -6.489841986455983
+      },
+      "allIndia2005": {
+        "req": null,
+        "san": 7582,
+        "pos": 3550,
+        "vacIgnoringSurplus": 3538,
+        "shortIgnoringSurplus": null
+      },
+      "allIndia2025": {
+        "req": null,
+        "san": 14151,
+        "pos": 5913,
+        "vacIgnoringSurplus": 8238,
+        "vacNet": 8238,
+        "shortIgnoringSurplus": null,
+        "fillRate": 41.78503285986856
+      }
+    },
+    "radiographers": {
+      "key": "radiographers",
+      "label": "Radiographers at CHCs",
+      "shortLabel": "Radiographers",
+      "hasReq": true,
+      "likeForLike": {
+        "unitCount": 25,
+        "excludedIds": [
+          "INAS",
+          "INBR",
+          "INCH",
+          "INDH",
+          "INDL",
+          "INJH",
+          "INMP",
+          "INMZ",
+          "INUP"
+        ],
+        "san05": 1666,
+        "pos05": 1334,
+        "san25": 3413,
+        "pos25": 2609,
+        "fill05": 80.0720288115246,
+        "fill25": 76.44301201289188,
+        "fillChangePp": -3.629016798632719,
+        "posChangePct": 95.57721139430285
+      },
+      "allIndia2005": {
+        "req": 3346,
+        "san": 1669,
+        "pos": 1337,
+        "vacIgnoringSurplus": 332,
+        "shortIgnoringSurplus": 1176
+      },
+      "allIndia2025": {
+        "req": 5663,
+        "san": 5088,
+        "pos": 3607,
+        "vacIgnoringSurplus": 1481,
+        "vacNet": 1481,
+        "shortIgnoringSurplus": 2217,
+        "fillRate": 70.89229559748428
+      }
+    },
+    "pharmacists": {
+      "key": "pharmacists",
+      "label": "Pharmacists at PHCs & CHCs",
+      "shortLabel": "Pharmacists",
+      "hasReq": true,
+      "likeForLike": {
+        "unitCount": 28,
+        "excludedIds": [
+          "INAS",
+          "INBR",
+          "INCH",
+          "INDL",
+          "INJH",
+          "INUP"
+        ],
+        "san05": 21053,
+        "pos05": 17691,
+        "san25": 28072,
+        "pos25": 21621,
+        "fill05": 84.03077946135943,
+        "fill25": 77.01980621259618,
+        "fillChangePp": -7.01097324876325,
+        "posChangePct": 22.214685433271157
+      },
+      "allIndia2005": {
+        "req": 26582,
+        "san": 21072,
+        "pos": 17708,
+        "vacIgnoringSurplus": 3380,
+        "shortIgnoringSurplus": 2858
+      },
+      "allIndia2025": {
+        "req": 31549,
+        "san": 36680,
+        "pos": 27498,
+        "vacIgnoringSurplus": 9185,
+        "vacNet": 9182,
+        "shortIgnoringSurplus": 5762,
+        "fillRate": 74.96728462377318
+      }
+    },
+    "labTechs": {
+      "key": "labTechs",
+      "label": "Lab technicians at PHCs & CHCs",
+      "shortLabel": "Lab technicians",
+      "hasReq": true,
+      "likeForLike": {
+        "unitCount": 28,
+        "excludedIds": [
+          "INAS",
+          "INBR",
+          "INCH",
+          "INDL",
+          "INJH",
+          "INUP"
+        ],
+        "san05": 14561,
+        "pos05": 12277,
+        "san25": 26436,
+        "pos25": 21165,
+        "fill05": 84.31426413021083,
+        "fill25": 80.06128007262824,
+        "fillChangePp": -4.252984057582594,
+        "posChangePct": 72.39553636881975
+      },
+      "allIndia2005": {
+        "req": 26582,
+        "san": 14571,
+        "pos": 12284,
+        "vacIgnoringSurplus": 2287,
+        "shortIgnoringSurplus": 7226
+      },
+      "allIndia2025": {
+        "req": 37212,
+        "san": 34551,
+        "pos": 26709,
+        "vacIgnoringSurplus": 7842,
+        "vacNet": 7842,
+        "shortIgnoringSurplus": 10745,
+        "fillRate": 77.30311713119737
+      }
+    },
+    "nurses": {
+      "key": "nurses",
+      "label": "Nursing staff at PHCs & CHCs",
+      "shortLabel": "Nursing staff",
+      "hasReq": true,
+      "likeForLike": {
+        "unitCount": 28,
+        "excludedIds": [
+          "INAS",
+          "INBR",
+          "INCH",
+          "INDL",
+          "INJH",
+          "INUP"
+        ],
+        "san05": 34038,
+        "pos05": 28913,
+        "san25": 77273,
+        "pos25": 60430,
+        "fill05": 84.9432986661966,
+        "fill25": 78.20325340028211,
+        "fillChangePp": -6.740045265914489,
+        "posChangePct": 109.00632933282606
+      },
+      "allIndia2005": {
+        "req": 46658,
+        "san": 34061,
+        "pos": 28930,
+        "vacIgnoringSurplus": 5280,
+        "shortIgnoringSurplus": 13352
+      },
+      "allIndia2025": {
+        "req": 108402,
+        "san": 94354,
+        "pos": 71417,
+        "vacIgnoringSurplus": 22937,
+        "vacNet": 22937,
+        "shortIgnoringSurplus": 39371,
+        "fillRate": 75.69048477012103
+      }
+    }
+  },
+  "stateCaveats": {
+    "INAS": [
+      "Missing most 2005 staffing figures (doctors, specialists, radiographers, pharmacists, lab technicians, nurses)."
+    ],
+    "INBR": [
+      "Missing 2005 building ownership breakdown and all 2005 staffing figures."
+    ],
+    "INJH": [
+      "Missing 2005 building ownership breakdown and all 2005 staffing figures."
+    ],
+    "INUP": [
+      "Missing all 2005 staffing figures.",
+      "Sharp 2024 → 2025 changes (cause not given in source): PHC doctors fell 2,827 → 1,682 while CHC specialists rose 976 → 1,519."
+    ],
+    "INAR": [
+      "Missing 2005 building ownership breakdown (Sub Centres, PHCs, CHCs)."
+    ],
+    "INDL": [
+      "Missing 2005 Sub Centre building breakdown. In 2025, Delhi had 2 rural Sub Centres and 0 rural PHCs/CHCs (staffing marked NAPP)."
+    ],
+    "INCH": [
+      "In 2025, Chandigarh had 0 rural Sub Centres, PHCs, and CHCs (building & staffing marked NAPP)."
+    ],
+    "INJK": [
+      "Missing 2005 building ownership breakdown.",
+      "Boundary change (Aug 2019): J&K and Ladakh were bifurcated into two UTs. 2005 and Change views combine Ladakh into J&K."
+    ],
+    "INLA": [
+      "Boundary change (Aug 2019): Ladakh became a separate UT; 2005 figures do not exist separately (\"-\"). 2005 and Change views combine Ladakh with Jammu & Kashmir."
+    ],
+    "INAP": [
+      "Boundary change (2014): Telangana was formed from Andhra Pradesh. 2005 and Change views combine Telangana into Andhra Pradesh."
+    ],
+    "INTG": [
+      "Boundary change (2014): Telangana did not exist in 2005 (\"-\"). 2005 and Change views combine Telangana with Andhra Pradesh."
+    ],
+    "INDH": [
+      "Boundary change (Jan 2020): Dadra & Nagar Haveli and Daman & Diu merged into one UT (2005 figures are already summed here).",
+      "Sharp 2024 → 2025 change (cause not given in source): rural CHCs went from 3 → 0 (2025 CHC staffing/buildings marked NAPP)."
+    ],
+    "INMN": [
+      "Missing 2005 PHC and CHC building ownership breakdowns."
+    ],
+    "INNL": [
+      "Missing 2005 Sub Centre building ownership breakdown. In 2025, 0 sanctioned radiographer posts (no fill rate)."
+    ],
+    "INHP": [
+      "Missing 2005 CHC specialists figures.",
+      "Sharp 2005 → 2025 change (cause not given in source): nursing staff fell from 1,259 → 214."
+    ],
+    "INOR": [
+      "Missing 2005 CHC specialists in-position & vacancy counts."
+    ],
+    "INMP": [
+      "Missing 2005 radiographer figures.",
+      "Sharp 2024 → 2025 change (cause not given in source): pharmacists fell from 2,015 → 1,193."
+    ],
+    "INMZ": [
+      "Missing 2005 radiographer figures. 0 sanctioned CHC specialist posts in 2005 and 2025 (no fill rate)."
+    ],
+    "INML": [
+      "Source quirk: 2025 pharmacist shortfall is printed as -24 in the report; treated here as surplus (0 gap)."
+    ],
+    "INWB": [
+      "Sharp 2024 → 2025 change (cause not given in source): lab technicians fell from 1,619 → 1,139."
+    ],
+    "INKL": [
+      "Sharp 2005 → 2025 change (cause not given in source): sanctioned CHC specialist posts fell from 424 → 38."
+    ],
+    "INTN": [
+      "Sharp 2005 → 2025 change (cause not given in source): rural CHCs rose from 35 → 388."
+    ],
+    "INGA": [
+      "In 2025, 0 sanctioned CHC specialist posts (no fill rate)."
+    ]
+  },
+  "sharpChangeFlags": [
+    {
+      "id": "INUP",
+      "metric": "doctors",
+      "period": "2024 → 2025",
+      "text": "2,827 → 1,682 PHC doctors (2024 → 2025; cause not given in source)"
+    },
+    {
+      "id": "INUP",
+      "metric": "specialists",
+      "period": "2024 → 2025",
+      "text": "976 → 1,519 CHC specialists (2024 → 2025; cause not given in source)"
+    },
+    {
+      "id": "INMP",
+      "metric": "pharmacists",
+      "period": "2024 → 2025",
+      "text": "2,015 → 1,193 pharmacists (2024 → 2025; cause not given in source)"
+    },
+    {
+      "id": "INWB",
+      "metric": "labTechs",
+      "period": "2024 → 2025",
+      "text": "1,619 → 1,139 lab technicians (2024 → 2025; cause not given in source)"
+    },
+    {
+      "id": "INDH",
+      "metric": "chc",
+      "period": "2024 → 2025",
+      "text": "3 → 0 rural CHCs (2024 → 2025; cause not given in source)"
+    },
+    {
+      "id": "INHP",
+      "metric": "nurses",
+      "period": "2005 → 2025",
+      "text": "1,259 → 214 nursing staff (2005 → 2025; cause not given in source)"
+    },
+    {
+      "id": "INKL",
+      "metric": "specialists",
+      "period": "2005 → 2025",
+      "text": "424 → 38 sanctioned specialists (2005 → 2025; cause not given in source)"
+    },
+    {
+      "id": "INTN",
+      "metric": "chc",
+      "period": "2005 → 2025",
+      "text": "35 → 388 rural CHCs (2005 → 2025; cause not given in source)"
+    }
+  ]
+}
